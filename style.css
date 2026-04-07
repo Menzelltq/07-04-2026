@@ -35,6 +35,9 @@ body{
     p {
         font-size: medium;
     }
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 /*PC/Laptop*/
 @media only screen and (min-width: 1024px) {
